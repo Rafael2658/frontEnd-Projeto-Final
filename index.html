@@ -1,0 +1,71 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sprint 1 - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topo">
+    <h1>Sprint 1: Dashboard</h1>
+    <p id="operador"></p>
+  </header>
+
+  <main class="container">
+
+    <!-- FORMULÁRIO -->
+    <section class="form-section">
+      <h2>Cadastro de Cliente</h2>
+
+      <form id="clienteForm">
+
+        <input
+          type="text"
+          id="nome"
+          placeholder="Nome do Cliente"
+          required
+        />
+
+        <input
+          type="email"
+          id="email"
+          placeholder="E-mail"
+          required
+        />
+
+        <select id="plano" required>
+          <option value="">Selecione um Plano</option>
+          <option value="gold">Gold</option>
+          <option value="silver">Silver</option>
+          <option value="bronze">Bronze</option>
+        </select>
+
+        <button type="submit">Salvar Cliente</button>
+
+      </form>
+    </section>
+
+    <!-- BUSCA -->
+    <section class="busca-section">
+      <input
+        type="text"
+        id="busca"
+        placeholder="Buscar cliente..."
+      />
+    </section>
+
+    <!-- CARDS -->
+    <section>
+      <h2>Clientes Cadastrados</h2>
+
+      <div id="cardsContainer" class="cards"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
